@@ -44,9 +44,6 @@ python step3_train_model.py
 ## About the data
 
 The data is **simulated** with realistic patterns (seasons, weekends, Austrian holidays).
-This keeps the project simple and easy to run.
-
-**Next step:** replace it with real Austrian load data from the ENTSO-E Transparency Platform.
 
 ## Tools
 
